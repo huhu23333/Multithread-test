@@ -1,0 +1,5 @@
+hidden_code/*
+!hidden_code/libhidden_code.so
+!hidden_code/include/
+build/*
+!build/.gitkeep
